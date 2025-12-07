@@ -1,0 +1,52 @@
+
+
+/* Mengatur ruang baca agar nyaman */
+.berita-isi {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* Judul besar */
+.berita-judul {
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+/* Gambar berita */
+.content-section {
+    margin-top: 110px;
+}
+
+/* Sidebar */
+.sidebar-box {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.sidebar-box ul {
+    padding-left: 20px;
+}
+
+.sidebar-box ul li {
+    margin-bottom: 8px;
+} 
+
+/* List lebih rapi */
+.berita-isi ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .berita-judul {
+        font-size: 26px;
+    }
+
+    .berita-isi {
+        font-size: 16px;
+    }
+}
